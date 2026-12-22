@@ -1,0 +1,16 @@
+prefix: "&8[&eCeles&6Coins&8] "
+
+settings:
+  starting-balance: 0.0
+
+messages:
+  no-permission: "&cYou do not have permission to use this command."
+  player-not-found: "&cPlayer not found."
+  invalid-amount: "&cPlease enter a valid positive number."
+  balance-self: "&eYour coins: &6%coins%"
+  balance-other: "&e%player%'s coins: &6%coins%"
+  gave: "&aGave &6%amount% &acoins to &e%player%&a. New balance: &6%coins%"
+  took: "&cTook &6%amount% &ccoins from &e%player%&c. New balance: &6%coins%"
+  set: "&eSet &f%player%&e's coins to &6%coins%&e."
+  reset: "&eReset &f%player%&e's coins to &60&e."
+  usage: "&cUsage: /coin [give|take|set|reset] <player> [amount]"
