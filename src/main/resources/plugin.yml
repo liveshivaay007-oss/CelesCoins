@@ -1,0 +1,17 @@
+name: CelesCoins
+version: 1.0.0
+main: fun.celestix.coins.CelesCoins
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+author: Celestix
+
+commands:
+  coin:
+    description: Manage or view player coins
+    aliases: [coins]
+    usage: /coin [give|take|set|reset] <player> [amount]
+
+permissions:
+  celescoins.admin:
+    description: Allows managing player coins
+    default: op
